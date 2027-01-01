@@ -3,7 +3,6 @@ import { Link, useParams } from "react-router-dom";
 import Rating from "../components/ui/rating";
 import Price from "../components/ui/price";
 import Book from "../components/ui/book";
-import React, { useState } from "react";
  
 const BookInfo = ({ books, addToCart, cart }) => {
   const { id } = useParams();

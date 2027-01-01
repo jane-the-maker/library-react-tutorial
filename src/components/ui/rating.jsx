@@ -1,5 +1,4 @@
 import React from "react";
-import book from "./book";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 const Rating = ({ rating }) => {

@@ -1,5 +1,4 @@
 import React from "react";
-import Book from "./book";
 
 const Price = ({ salePrice, originalPrice }) => {
   return (
